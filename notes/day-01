@@ -1,1 +1,20 @@
-Installed Virtualbox, had to install python package ro get it to run install. Got Unbuntu to  install successfully.
+Day 1 — Lab Setup (VirtualBox + Ubuntu)
+
+Objective: Build a working VM lab + start evidence repo.
+
+Downloads: VirtualBox installer, Ubuntu 24.04.3 ISO, tracker file.
+
+VM Build: Ubuntu 24 (64-bit), 3 CPUs, ~4.9GB RAM, 25GB disk, NAT.
+
+Issue hit:  VirtualBox wouldn’t run until I installed dependencies:
+Python Core / win32.api
+
+Error message: 
+
+Fix: Installed Python package from the  python.org website. I had an older version of Python installed.
+
+Snapshot: baseline_clean created (YES)
+
+Artifacts: (list your screenshots and where you saved them)
+
+Tomorrow plan: Wireshark capture (DNS + TLS) and write findings.
