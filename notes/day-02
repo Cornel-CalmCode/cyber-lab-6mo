@@ -1,0 +1,30 @@
+Day 2 — Wireshark: DNS + TLS
+
+Objective: Capture DNS and TLS traffic and extract security meaning.
+
+What I captured: I captured many different protocols in my first session using Wireshark. 
+  Protocols: DNS, ARP, TLSv1, TCP, DHCP, LLMNR, NBNS, MDNS, QUIC, IGMP, ICMP. I will research all protocols and provide a detailed write up.
+
+DNS observations:
+
+Example query: ________
+
+Query type: A/AAAA
+
+Response IPs: ________
+
+TLS observations:
+
+Destination domain/site: ________
+
+What I can see: endpoints, timing, handshake
+
+What I can’t see: encrypted payload/content
+
+3 security takeaways:
+1)
+2)
+3)
+
+Artifacts: list your screenshot filenames
+
